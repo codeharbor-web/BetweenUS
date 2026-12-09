@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Collections &mdash; Between Us | Atelier Bespoke &amp; Wholesale Ready-to-Wear</title>
+  <meta name="description" content="Explore Between Us intimate apparel collections across Between Us Atelier bespoke creations and Between Us Wholesale ready-to-wear lines.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Bodoni+Moda:ital,opsz,wght@0,6..96,400;0,6..96,500;0,6..96,600;1,6..96,400;1,6..96,500&family=DM+Sans:ital,opsz,wght@0,9..40,300;0,9..40,400;0,9..40,500;1,9..40,300;1,9..40,400&family=Great+Vibes&family=Montserrat:wght@400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body data-page="collections">
+  <a href="#main-content" class="skip-link">Skip to content</a>
+  <div id="site-header-mount"></div>
+
+  <main id="main-content" class="page-main">
+
+    <!-- Page Banner -->
+    <section class="page-banner">
+      <div class="container">
+        <div class="page-banner__breadcrumbs">
+          <a href="index.html">Home</a>
+          <span>/</span>
+          <span>Collections</span>
+        </div>
+        <div class="page-banner__grid">
+          <div>
+            <span class="eyebrow">Garment Archive &amp; Line Directory</span>
+            <h1 class="display-xl" style="margin-top:0.85rem;">Curated <span class="serif-italic">Collections</span></h1>
+          </div>
+          <div>
+            <p class="lead">Filter between bespoke couture commissions from <strong>Between Us Atelier</strong> and commercial ready-to-wear lines from <strong>Between Us Wholesale</strong>. Each dossier details materials, construction, sizing protocol, and direct inquiry access.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Filterable Collection Showcase -->
+    <section class="section section--ivory-light">
+      <div class="container">
+        <div class="filter-bar">
+          <div class="filter-tabs" role="tablist" aria-label="Filter collections by business division">
+            <button type="button" class="filter-tab is-active" data-division="all">All Divisions</button>
+            <button type="button" class="filter-tab" data-division="atelier">Between Us Atelier (Bespoke)</button>
+            <button type="button" class="filter-tab" data-division="wholesale">Between Us Wholesale (Ready-to-Wear)</button>
+          </div>
+          <div id="collection-count" style="font-size:0.75rem;letter-spacing:0.14em;text-transform:uppercase;color:var(--charcoal-muted);"></div>
+        </div>
+
+        <div class="catalog-grid" id="all-collections-grid" aria-live="polite"></div>
+      </div>
+    </section>
+
+    <!-- Division Guidance Band -->
+    <section class="section section--border-top">
+      <div class="container">
+        <div class="cooperation-grid reveal">
+          <div class="cooperation-card cooperation-card--atelier">
+            <span class="eyebrow eyebrow--light">Bespoke Commissions</span>
+            <h2 class="display-md">Seeking Personalized Sizing or Bridal Couture?</h2>
+            <p class="lead">Every Atelier design can be adapted in silk weight, neckline proportion, lace placement, and custom measurements.</p>
+            <div class="btn-group" style="margin-top:auto;">
+              <a href="bespoke.html" class="btn btn--light">Explore Atelier</a>
+              <a href="contact.html?division=atelier" data-inquiry-division="atelier" class="btn btn--outline-light">Bespoke Inquiry</a>
+            </div>
+          </div>
+
+          <div class="cooperation-card cooperation-card--wholesale">
+            <span class="eyebrow eyebrow--charcoal">Trade &amp; Buyers</span>
+            <h2 class="display-md">Evaluating Assortments for Retail Distribution?</h2>
+            <p class="lead">Request seasonal line sheets, physical textile swatch cards, commercial MOQ tiers, and private-label specifications.</p>
+            <div class="btn-group" style="margin-top:auto;">
+              <a href="wholesale.html" class="btn btn--charcoal">Explore Wholesale</a>
+              <a href="contact.html?division=wholesale" data-inquiry-division="wholesale" class="btn btn--outline">Wholesale Inquiry</a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <div id="site-footer-mount"></div>
+
+  <script src="js/site-config.js" defer></script>
+  <script src="js/catalog-data.js" defer></script>
+  <script src="js/team-data.js" defer></script>
+  <script src="js/main.js" defer></script>
+</body>
+</html>

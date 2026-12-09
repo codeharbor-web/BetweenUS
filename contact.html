@@ -1,0 +1,137 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Contact &amp; Inquiries &mdash; Between Us | Atelier &amp; Wholesale</title>
+  <meta name="description" content="Connect with Between Us Atelier for bespoke lingerie commissions or Between Us Wholesale for international commercial partnerships and line sheet requests.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Bodoni+Moda:ital,opsz,wght@0,6..96,400;0,6..96,500;0,6..96,600;1,6..96,400;1,6..96,500&family=DM+Sans:ital,opsz,wght@0,9..40,300;0,9..40,400;0,9..40,500;1,9..40,300;1,9..40,400&family=Great+Vibes&family=Montserrat:wght@400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body data-page="contact">
+  <a href="#main-content" class="skip-link">Skip to content</a>
+  <div id="site-header-mount"></div>
+
+  <main id="main-content" class="page-main">
+
+    <!-- Page Banner -->
+    <section class="page-banner">
+      <div class="container">
+        <div class="page-banner__breadcrumbs">
+          <a href="index.html">Home</a>
+          <span>/</span>
+          <span>Contact</span>
+        </div>
+        <div class="page-banner__grid">
+          <div>
+            <span class="eyebrow">Corporate &amp; Private Desk</span>
+            <h1 class="display-xl" style="margin-top:0.85rem;">Inquiries &amp; <span class="serif-italic">Partnerships</span></h1>
+          </div>
+          <div>
+            <p class="lead">Between Us welcomes direct email inquiries for private bespoke commissions under <strong>Between Us Atelier</strong> and commercial retail partnerships under <strong>Between Us Wholesale</strong>.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Dual Inquiry Pathways & Structured Mailto Composer -->
+    <section class="section section--ivory-light">
+      <div class="container">
+        <div class="contact-layout reveal">
+
+          <!-- Left Column: Direct Division Desks (No invented contact details!) -->
+          <div style="display:flex;flex-direction:column;gap:1.75rem;">
+            <div class="cooperation-card cooperation-card--atelier" style="padding:2rem;">
+              <span class="eyebrow eyebrow--light">Division I &middot; Private Salon</span>
+              <h2 class="display-sm">Between Us Atelier</h2>
+              <p style="font-size:0.9rem;color:rgba(245,241,234,0.84);">For private bespoke sizing, custom silk and French lace design commissions, bridal trousseaus, and fitting consultations.</p>
+              <div>
+                <a href="#" data-inquiry-division="atelier" class="btn btn--light" style="width:100%;">Open Bespoke Email Inquiry</a>
+              </div>
+            </div>
+
+            <div class="cooperation-card cooperation-card--wholesale" style="padding:2rem;">
+              <span class="eyebrow eyebrow--charcoal">Division II &middot; Trade &amp; B2B</span>
+              <h2 class="display-sm">Between Us Wholesale</h2>
+              <p style="font-size:0.9rem;color:var(--charcoal-soft);">For international boutiques, luxury department stores, seasonal line sheets, sample requests, ODM capsules, and regional distribution.</p>
+              <div>
+                <a href="#" data-inquiry-division="wholesale" class="btn btn--charcoal" style="width:100%;">Open Wholesale Email Inquiry</a>
+              </div>
+            </div>
+
+            <div class="inquiry-notice">
+              <strong style="display:block;font-size:0.72rem;letter-spacing:0.16em;text-transform:uppercase;color:var(--burgundy);margin-bottom:0.35rem;">Verified Contact Details Notice</strong>
+              No placeholder email addresses, telephone numbers, or office street addresses have been invented. Once official Between Us contact addresses are approved, configure them once in <code>js/site-config.js</code> to bind every email inquiry link site-wide.
+            </div>
+          </div>
+
+          <!-- Right Column: Structured Email Inquiry Composer -->
+          <div>
+            <form class="inquiry-form" id="corporateInquiryForm">
+              <div>
+                <span class="eyebrow">Structured Email Composer</span>
+                <h2 class="display-md" style="margin-top:0.5rem;">Prepare Your <span class="serif-italic">Inquiry Brief</span></h2>
+                <p style="font-size:0.88rem;color:var(--charcoal-muted);margin-top:0.4rem;">Complete the fields below to launch a cleanly formatted email inquiry in your mail client or copy the summary directly.</p>
+              </div>
+
+              <div class="form-field">
+                <label for="inqDivision">Inquiry Division</label>
+                <select id="inqDivision" name="division" required>
+                  <option value="atelier">Between Us Atelier &mdash; Bespoke Commission</option>
+                  <option value="wholesale">Between Us Wholesale &mdash; Commercial Partnership</option>
+                  <option value="general">General Corporate &amp; Media Inquiry</option>
+                </select>
+              </div>
+
+              <div class="form-row">
+                <div class="form-field">
+                  <label for="inqName">Full Name</label>
+                  <input type="text" id="inqName" name="name" placeholder="Your name" required>
+                </div>
+                <div class="form-field">
+                  <label for="inqOrg">Company / Boutique (Optional)</label>
+                  <input type="text" id="inqOrg" name="organization" placeholder="Store, showroom, or private client">
+                </div>
+              </div>
+
+              <div class="form-row">
+                <div class="form-field">
+                  <label for="inqRegion">Country / Region</label>
+                  <input type="text" id="inqRegion" name="region" placeholder="e.g., Europe, North America, Asia-Pacific">
+                </div>
+                <div class="form-field">
+                  <label for="inqSubject">Subject / Reference</label>
+                  <input type="text" id="inqSubject" name="subject" placeholder="e.g., Bridal Trousseau or SS27 Line Sheet" required>
+                </div>
+              </div>
+
+              <div class="form-field">
+                <label for="inqDetails">Inquiry Details</label>
+                <textarea id="inqDetails" name="details" placeholder="Share your preferred silhouettes, timeline, commercial volume range, or questions..." required></textarea>
+              </div>
+
+              <div class="btn-group">
+                <button type="submit" class="btn btn--primary">Launch Email Inquiry</button>
+                <button type="button" class="btn btn--outline" id="copyInquiryBtn">Copy Inquiry Summary</button>
+              </div>
+
+              <div class="form-feedback" id="inquiryFeedback" role="status" aria-live="polite"></div>
+            </form>
+          </div>
+
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <div id="site-footer-mount"></div>
+
+  <script src="js/site-config.js" defer></script>
+  <script src="js/catalog-data.js" defer></script>
+  <script src="js/team-data.js" defer></script>
+  <script src="js/main.js" defer></script>
+</body>
+</html>
